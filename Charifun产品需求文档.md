@@ -9,5 +9,5 @@
 # 2.功能描述
 ## [2.1【商家快捷入口】功能描述](https://github.com/346982163/Charifun/wiki/2.1%E3%80%90%E5%95%86%E5%AE%B6%E5%BF%AB%E6%8D%B7%E5%85%A5%E5%8F%A3%E3%80%91%E5%8A%9F%E8%83%BD%E6%8F%8F%E8%BF%B0)
 ## [2.2【商品管理】功能描述](https://github.com/346982163/Charifun/wiki/2.2%E3%80%90%E5%95%86%E5%93%81%E7%AE%A1%E7%90%86%E3%80%91%E5%8A%9F%E8%83%BD%E6%8F%8F%E8%BF%B0)
-## 2.3[2.3【发送订单】功能描述](https://github.com/346982163/Charifun/wiki/2.3%E3%80%90%E5%8F%91%E9%80%81%E8%AE%A2%E5%8D%95%E3%80%91%E5%8A%9F%E8%83%BD%E6%8F%8F%E8%BF%B0)
+## [2.3【发送订单】功能描述](https://github.com/346982163/Charifun/wiki/2.3%E3%80%90%E5%8F%91%E9%80%81%E8%AE%A2%E5%8D%95%E3%80%91%E5%8A%9F%E8%83%BD%E6%8F%8F%E8%BF%B0)
 ## [2.4【我的订单】功能描述](https://github.com/346982163/Charifun/wiki/2.4%E3%80%90%E6%88%91%E7%9A%84%E8%AE%A2%E5%8D%95%E3%80%91%E5%8A%9F%E8%83%BD%E6%8F%8F%E8%BF%B0)
